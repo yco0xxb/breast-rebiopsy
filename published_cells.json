@@ -1,0 +1,12 @@
+{
+  "provenance": "Manuscript tables and narrative. Rounded published cells for arithmetic consistency checks only.",
+  "site_lesions": [2940, 2310, 1752, 1236, 976, 686],
+  "site_upgrades": [340, 320, 236, 152, 131, 88],
+  "sets": {"development": 6040, "temporal": 962, "external": 2898},
+  "pooled": {"n": 9900, "subjects": 9160, "upgrades": 1267},
+  "external_rates": {"sensitivity": 0.836, "specificity": 0.792, "ppv": 0.371, "npv": 0.970},
+  "bands": {"counts": [1010, 735, 670, 345, 138], "expected_pct": [3.5, 7.8, 16.4, 28.0, 54.6], "observed_pct": [3.4, 7.5, 15.8, 28.5, 56.0], "pooled_expected_pct": 12.9, "pooled_observed_pct": 12.8},
+  "net_benefit": {"thresholds": [0.10, 0.15, 0.20, 0.30], "all": [0.031, -0.026, -0.090, -0.246], "score_at_020": 0.0616},
+  "window": {"screened": 2280, "scored": 1980, "upgrades": 279, "alerts": 568, "misses": 43, "coverage_pct": 86.8, "alert_pct": 28.7, "sensitivity": 0.846, "specificity": 0.805, "ppv": 0.415, "npv": 0.970, "repeats_alert": 130, "repeats_other": 88, "repeat_yield_alert_pct": 38.0, "repeat_yield_other_pct": 19.0, "found": 66, "extra_procedures": 95, "extra_detected": 25, "reading_hours": 43.5, "read_minutes": 4.6},
+  "strategy": {"usual": {"repeat": 186, "found": 43}, "at_020": {"repeat": 288, "found": 107}, "extra_per_detection": 1.59}
+}

@@ -1,0 +1,4 @@
+CSAW-CC — Karolinska Institutet, Swedish research data catalogue, CC BY 4.0. Catalogue attribution and access terms apply to the source data.
+EMBED — Emory University, HITI Lab. The EMBED data use agreement governs the collection.
+Manuscript, supplementary materials and clinical records — rights remain with their respective holders.
+PyTorch, torchvision, NumPy, SciPy, scikit-learn, OmegaConf, Matplotlib and pydicom retain the copyright and license notices distributed with each package.

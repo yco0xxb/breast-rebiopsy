@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breast-lesion-repeat-biopsy"
+version = "0.1.0"
+description = "Identifying breast lesions requiring repeat biopsy with a task-adapted foundation model"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+package-dir = {"" = "code"}
+packages = ["lesionstudy"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[project.scripts]
+lesion-study = "lesionstudy.main:main"
+
+[tool.black]
+line-length = 110
+target-version = ["py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 110
+src_paths = ["code"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
+files = ["code/lesionstudy"]

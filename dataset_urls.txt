@@ -1,0 +1,4 @@
+https://researchdata.se/en/catalogue/dataset/2021-204-1/1
+https://docs.hitilab.com/docs/datasets/embed
+https://api.researchdata.se/dataset/2021-204-1/1/file/documentation/CSAW-CC_breast_cancer_screening_data.csv
+https://docs.hitilab.com/docs/datasets/embed/open-data-download
